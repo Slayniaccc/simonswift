@@ -29,6 +29,19 @@ public class simonswift {
     private static void disableInputButtons() {
         bot.disableAllButtons();
     }
+    private static void showColour(int index) throws InterruptedException {
+    bot.fillUnderlights(RGB[index]);
+    Thread.sleep(700);
+    bot.disableUnderlights();
+    Thread.sleep(250);
+}
+
+private static void showSequence(int[] seq, int length) throws InterruptedException {
+    for (int i = 0; i < length; i++) {
+        showColour(seq[i]);
+    }
+}
+
 
     public static void main(String[] args) throws InterruptedException {
         System.out.println("=== Simon Swift Starting ===");
