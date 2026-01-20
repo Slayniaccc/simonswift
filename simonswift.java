@@ -41,6 +41,25 @@ private static void showSequence(int[] seq, int length) throws InterruptedExcept
         showColour(seq[i]);
     }
 }
+private static void flashRandomLEDs(int times) throws InterruptedException {
+    for (int i = 0; i < times; i++) {
+        bot.fillUnderlights(RGB[rand.nextInt(4)]);
+        Thread.sleep(200);
+        bot.disableUnderlights();
+        Thread.sleep(150);
+    }
+}
+
+private static void celebrationDive(int score) throws InterruptedException {
+    int speed = (score < 5) ? 40 : Math.min(score * 10, 100);
+
+    flashRandomLEDs(6);
+    bot.move(speed, speed, 1500);
+    bot.move(speed, -speed, 600);
+    bot.move(speed, speed, 1500);
+    flashRandomLEDs(6);
+}
+
 
 
     public static void main(String[] args) throws InterruptedException {
