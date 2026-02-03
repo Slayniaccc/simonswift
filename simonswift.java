@@ -55,6 +55,8 @@ public class simonswift {
         }
     }
  public static void main(String[] args) throws InterruptedException {
+       System.out.println("=== Simon Swift Starting ===");
+
     }
 
 
