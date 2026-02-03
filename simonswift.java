@@ -120,6 +120,9 @@ score++;
                     Thread.sleep(20);
                 }
 
+   if (!playerInput.isEmpty()) {
+                        int v = playerInput.get(0);
+                    }
 
 
 
