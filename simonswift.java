@@ -79,6 +79,7 @@ long start = System.currentTimeMillis();
                     disableInputButtons();
                     return;
                 }
+ disableInputButtons();
 
 
 
