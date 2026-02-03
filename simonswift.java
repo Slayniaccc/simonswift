@@ -102,6 +102,7 @@ long start = System.currentTimeMillis();
 
     }
 
+score++;
 
 
 
