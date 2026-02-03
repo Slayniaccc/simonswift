@@ -69,6 +69,7 @@ public class simonswift {
               System.out.println("Repeat the sequence!");
 playerInput.clear();
 enableInputButtons();
+long start = System.currentTimeMillis();
 
 
 
