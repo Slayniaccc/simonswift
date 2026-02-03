@@ -12,5 +12,8 @@ public class simonswift {
     };
 
     private static List<Integer> playerInput = new ArrayList<>();
+    private static void addInput(int colourIndex) {
+        playerInput.add(colourIndex);
+    }
 
 }
