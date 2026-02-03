@@ -37,6 +37,8 @@ public class simonswift {
         }
     }
 
+ private static void celebrationDive(int score) throws InterruptedException {
+    }
 
 
 }
