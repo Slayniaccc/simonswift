@@ -104,6 +104,8 @@ long start = System.currentTimeMillis();
 
 score++;
   if (round % 5 == 0) {
+        System.out.println("Press A to quit or ANY other to continue (5s)");
+
             }
 
 
