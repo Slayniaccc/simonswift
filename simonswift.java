@@ -116,6 +116,9 @@ score++;
 
 
 
+  while (!decisionMade && System.currentTimeMillis() - quitStart < 5000) {
+                    Thread.sleep(20);
+                }
 
 
 
