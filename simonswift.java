@@ -58,6 +58,8 @@ public class simonswift {
        System.out.println("=== Simon Swift Starting ===");
        System.out.println("A=RED | B=GREEN | X=BLUE | Y=YELLOW");
   int[] sequence = new int[200];
+   int round = 1;
+
 
 
     }
