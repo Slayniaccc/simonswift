@@ -142,6 +142,9 @@ score++;
 }
 }
 Thread.sleep(20);
+bot.disableAllButtons();
 
+
+round++
 }
 }
