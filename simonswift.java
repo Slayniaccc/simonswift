@@ -107,6 +107,8 @@ score++;
         System.out.println("Press A to quit or ANY other to continue (5s)");
 
             }
+ boolean decisionMade = false;
+                long quitStart = System.currentTimeMillis();
 
 
 
