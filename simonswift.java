@@ -24,9 +24,11 @@ public class simonswift {
   private static void disableInputButtons() {
         bot.disableAllButtons();
     }
-   private static void showColour(int index) throws InterruptedException {
+     private static void showColour(int index) throws InterruptedException {
         bot.fillUnderlights(RGB[index]);
         Thread.sleep(700);
+        bot.disableUnderlights();
+        Thread.sleep(250);
     }
 
 
