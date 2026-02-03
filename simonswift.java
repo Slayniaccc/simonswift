@@ -62,6 +62,8 @@ public class simonswift {
  int score = 0;
 
    while (true) {
+    sequence[round - 1] = rand.nextInt(4);
+
         }
 
 
