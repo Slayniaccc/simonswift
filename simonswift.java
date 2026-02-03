@@ -83,6 +83,8 @@ long start = System.currentTimeMillis();
     for (int i = 0; i < round; i++) {
             }
    if (!Objects.equals(playerInput.get(i), sequence[i])) {
+     System.out.println("Game Over!");
+
                 }
 
 
