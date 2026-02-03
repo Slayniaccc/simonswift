@@ -31,8 +31,12 @@ public class simonswift {
         Thread.sleep(250);
     }
 
-  private static void showSequence(int[] seq, int length) throws InterruptedException {
+    private static void showSequence(int[] seq, int length) throws InterruptedException {
+        for (int i = 0; i < length; i++) {
+            showColour(seq[i]);
+        }
     }
+
 
 
 }
