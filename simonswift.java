@@ -109,6 +109,10 @@ score++;
             }
  boolean decisionMade = false;
                 long quitStart = System.currentTimeMillis();
+  bot.enableButton(Button.A, () -> { playerInput.add(99); });
+                bot.enableButton(Button.B, () -> { playerInput.add(50); });
+                bot.enableButton(Button.X, () -> { playerInput.add(50); });
+                bot.enableButton(Button.Y, () -> { playerInput.add(50); });
 
 
 
