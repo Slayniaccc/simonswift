@@ -90,6 +90,8 @@ long start = System.currentTimeMillis();
 
                 }
 
+     if (score >= 5) celebrationDive(score);
+
 
 
 
