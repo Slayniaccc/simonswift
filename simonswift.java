@@ -74,6 +74,11 @@ long start = System.currentTimeMillis();
                 Thread.sleep(20);
             }
 
+  if (System.currentTimeMillis() - start > 10000) {
+                    System.out.println("Input timeout! Game Over.");
+                    disableInputButtons();
+                    return;
+                }
 
 
 
