@@ -46,6 +46,9 @@ public class simonswift {
         flashRandomLEDs(6);
     }
 
+    private static void flashRandomLEDs(int times) throws InterruptedException {
+    }
+
 
 
 
