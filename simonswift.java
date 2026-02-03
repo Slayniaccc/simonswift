@@ -84,6 +84,9 @@ long start = System.currentTimeMillis();
             }
    if (!Objects.equals(playerInput.get(i), sequence[i])) {
      System.out.println("Game Over!");
+      System.out.println("Final Score: " + score);
+                    System.out.println("Final Round: " + round);
+
 
                 }
 
