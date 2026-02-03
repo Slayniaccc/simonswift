@@ -54,6 +54,9 @@ public class simonswift {
             Thread.sleep(150);
         }
     }
+ public static void main(String[] args) throws InterruptedException {
+    }
+
 
 
 
