@@ -67,6 +67,8 @@ public class simonswift {
          System.out.println("Watch the sequence...");
            showSequence(sequence, round);
               System.out.println("Repeat the sequence!");
+playerInput.clear();
+
 
 
 
