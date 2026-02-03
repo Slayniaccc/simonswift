@@ -70,6 +70,9 @@ public class simonswift {
 playerInput.clear();
 enableInputButtons();
 long start = System.currentTimeMillis();
+   while (playerInput.size() < round) {
+                Thread.sleep(20);
+            }
 
 
 
