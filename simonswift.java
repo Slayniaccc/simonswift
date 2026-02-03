@@ -11,5 +11,6 @@ public class simonswift {
         {255, 255, 0}  // YELLOW
     };
 
+    private static List<Integer> playerInput = new ArrayList<>();
 
 }
