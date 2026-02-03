@@ -46,8 +46,13 @@ public class simonswift {
         flashRandomLEDs(6);
     }
 
-    private static void flashRandomLEDs(int times) throws InterruptedException {
+   private static void flashRandomLEDs(int times) throws InterruptedException {
+        for (int i = 0; i < times; i++) {
+            bot.fillUnderlights(RGB[rand.nextInt(4)]);
+            Thread.sleep(200);
+        }
     }
+
 
 
 
