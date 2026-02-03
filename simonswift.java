@@ -21,6 +21,9 @@ public class simonswift {
         bot.enableButton(Button.X, () -> addInput(2));
         bot.enableButton(Button.Y, () -> addInput(3));
     }
+  private static void disableInputButtons() {
+        bot.disableAllButtons();
+    }
 
 
 }
