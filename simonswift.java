@@ -123,6 +123,12 @@ score++;
    if (!playerInput.isEmpty()) {
                         int v = playerInput.get(0);
                     }
+                        if (v == 99) {
+                            System.out.println("See you again champ!");
+                            System.out.println("Final Score: " + score);
+                            System.out.println("Final Round: " + round);
+                        }
+
 
 
 
