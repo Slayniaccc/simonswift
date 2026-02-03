@@ -130,7 +130,10 @@ score++;
                         }
   if (score >= 5) celebrationDive(score);
                             bot.disableAllButtons();
-                            return;
+                            return;  
+                        }else {
+                            decisionMade = true;
+
 
 
 
