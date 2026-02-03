@@ -82,6 +82,8 @@ long start = System.currentTimeMillis();
  disableInputButtons();
     for (int i = 0; i < round; i++) {
             }
+   if (!Objects.equals(playerInput.get(i), sequence[i])) {
+                }
 
 
 
