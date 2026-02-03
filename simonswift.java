@@ -141,3 +141,7 @@ score++;
 
 }
 }
+Thread.sleep(20);
+
+}
+}
