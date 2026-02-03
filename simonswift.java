@@ -80,6 +80,9 @@ long start = System.currentTimeMillis();
                     return;
                 }
  disableInputButtons();
+    for (int i = 0; i < round; i++) {
+            }
+
 
 
 
