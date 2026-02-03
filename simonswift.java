@@ -68,6 +68,7 @@ public class simonswift {
            showSequence(sequence, round);
               System.out.println("Repeat the sequence!");
 playerInput.clear();
+enableInputButtons();
 
 
 
