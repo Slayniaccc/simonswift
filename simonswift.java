@@ -56,6 +56,8 @@ public class simonswift {
     }
  public static void main(String[] args) throws InterruptedException {
        System.out.println("=== Simon Swift Starting ===");
+       System.out.println("A=RED | B=GREEN | X=BLUE | Y=YELLOW");
+
 
     }
 
