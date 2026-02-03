@@ -128,8 +128,13 @@ score++;
                             System.out.println("Final Score: " + score);
                             System.out.println("Final Round: " + round);
                         }
+  if (score >= 5) celebrationDive(score);
+                            bot.disableAllButtons();
+                            return;
 
 
 
 
+
+}
 }
