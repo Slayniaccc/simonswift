@@ -15,7 +15,12 @@ public class simonswift {
     private static void addInput(int colourIndex) {
         playerInput.add(colourIndex);
     }
-  private static void enableInputButtons() {
+ private static void enableInputButtons() {
+        bot.enableButton(Button.A, () -> addInput(0));
+        bot.enableButton(Button.B, () -> addInput(1));
+        bot.enableButton(Button.X, () -> addInput(2));
+        bot.enableButton(Button.Y, () -> addInput(3));
     }
+
 
 }
