@@ -103,6 +103,8 @@ long start = System.currentTimeMillis();
     }
 
 score++;
+  if (round % 5 == 0) {
+            }
 
 
 
