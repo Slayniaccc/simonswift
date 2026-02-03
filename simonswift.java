@@ -65,6 +65,10 @@ public class simonswift {
     sequence[round - 1] = rand.nextInt(4);
         System.out.println("\nRound " + round + " | Score " + score);
          System.out.println("Watch the sequence...");
+           showSequence(sequence, round);
+              System.out.println("Repeat the sequence!");
+
+
 
 
         }
