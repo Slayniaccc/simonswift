@@ -61,6 +61,8 @@ public class simonswift {
    int round = 1;
  int score = 0;
 
+   while (true) {
+        }
 
 
     }
