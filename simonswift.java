@@ -40,6 +40,10 @@ public class simonswift {
   private static void celebrationDive(int score) throws InterruptedException {
         int speed = (score < 5) ? 40 : Math.min(score * 10, 100);
     }
+  private static void celebrationDive(int score) throws InterruptedException {
+        int speed = (score < 5) ? 40 : Math.min(score * 10, 100);
+        flashRandomLEDs(6);
+    }
 
 
 }
