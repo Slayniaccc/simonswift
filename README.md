@@ -1,25 +1,51 @@
-# SwiftBot Work Repository – CS1704
-Welcome to your repository!
+# SimonSwift
 
-The CS1814 Software Implementation Assessment requires you to demonstrate sufficient aptitude in planning, managing, and tracking a non-trivial activity (LO5). This year, we will use your GitHub Classroom activity to evaluate how effectively you have met this learning outcome. 
-Working toward your coding assignment includes completing the weekly lab tasks and writing practice programs to build the necessary skills. Therefore, this repository should be used to store all of your SwiftBot-related Java work for CS1704, including:
-- Weekly lab exercises (e.g., _DoesMySwiftBotWork, Calibrate Your SwiftBot_)
--	Formative Task 2
--	Any work for Assignment 3 – CS1814 Software Implementation
+A Java implementation of the classic *Simon Says* memory game, built to run on a **SwiftBot** (Raspberry Pi-based robot) as part of university coursework (CS1704 / CS1814).
 
-## What you need to do:
--	You will have only one repository for CS1704.
--	Create **one Maven-enabled Java project** for the entire module. Give the project a suitable name that reflects its purpose.
--	For each new task, create **a separate class file** rather than creating additional projects. Choose an appropriate class name that reflects its purpose and makes its role in the program clear. For example, you can name each class according to its purpose, (e.g., _DoesMySwiftBotWork, CalibrateMySwiftBot, SimonSwift, TestRandomColourGenerator_).
--	For **work already completed**, copy and paste it into the Maven-enabled Java project you created, then upload the project to GitHub Classroom.
--	**Commit your work early and often**. This is good Git practice and allows us to see steady progress (LO5) rather than large uploads at the end.
+The game generates a sequence of LED colour flashes, and the player must repeat the sequence back correctly using the SwiftBot's inputs. Each successful round extends the sequence by one step, testing the player's memory and reaction speed.
 
-Regular commits also help you maintain version control, avoid data loss, and meet the activity expectation outlined in the brief.
+## Features
 
-## IMPORTANT
--	Work that is not pushed to this repository will not be considered when evaluating LO5.
--	Therefore, it is your responsibility to ensure your repository is up to date.
+- Randomised colour sequence generation, increasing in length each round
+- LED output via SwiftBot hardware to display the sequence
+- Input handling to capture and validate the player's response
+- Game-state tracking for round progression, scoring, and win/loss conditions
+- Modular class structure separating game logic from hardware control
 
-The purpose of this GitHub repository is only to evaluate your planning and progress towards Assignment 3 (LO5). The code (i.e., your .java files) you wish to be considered towards the CS1814 assignment must be uploaded to WiseFlow on or before the submission deadline (refer to the assignment brief for more information). In the event that you have not uploaded your code to WiseFlow, or the uploaded code is faulty, any code stored in this repository will **not** be considered a valid submission. You will **not be permitted** to access this repository during the viva.
+## How It Works
 
-If you have any issues with Git or GitHub, please ask during the lab sessions.
+1. The game lights up the SwiftBot's LEDs in a randomly generated sequence.
+2. The player repeats the sequence using the corresponding inputs.
+3. If correct, the sequence grows by one more step and repeats.
+4. If incorrect, the game ends and the player's score (sequence length reached) is recorded.
+
+## Tech Stack
+
+- **Language:** Java
+- **Build tool:** Maven
+- **Hardware:** SwiftBot (Raspberry Pi-based robot)
+
+## Project Structure
+
+| File | Purpose |
+|---|---|
+| `simonswift.java` | Core game logic and SwiftBot LED/input control for the Simon Says game |
+
+## Getting Started
+
+This project is built as a Maven-enabled Java project intended to run on SwiftBot hardware.
+
+```bash
+git clone https://github.com/Slayniaccc/simonswift.git
+cd simonswift
+mvn compile
+```
+
+> Note: running the game requires a connected SwiftBot device; the LED and input calls in this project are written against the SwiftBot hardware API.
+
+## What I Learned
+
+- Translating a simple game's logic into a real-time, hardware-driven control loop
+- Working with random sequence generation and state tracking across game rounds
+- Structuring a small Java/Maven project with clear, single-responsibility classes
+- Practising consistent, incremental version control through regular commits
